@@ -1,0 +1,20 @@
+{
+  "name": "orbit-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node build.mjs && node server/start.js",
+    "build": "node build.mjs",
+    "test": "node --test",
+    "start": "node server/start.js"
+  },
+  "dependencies": {
+    "lucide-react": "0.553.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
